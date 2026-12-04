@@ -37,4 +37,19 @@ FOT-筑紫明朝 Pr6N E <FOT-TsukuMin Pr6N E>
 华康翩翩体W5-A <DFHanziPenW5-A>
 ....
 
+== 第 2 期
+
+EP.01-13 含 {dl_link}/{tag_big}/Watakon_S2_Effect.7z[OP 特效]
+
+{dl_link}/{tag_chi}/Watakon_S2_Web_JPCH.7z[简繁日双语 Web 合集]
+
+.所需字体
+....
+FOT-TsukuMin Pr6N B
+FOT-筑紫明朝 Pr6N E <FOT-TsukuMin Pr6N E>
+HYQiuShi W
+汉仪玄宋 55S <HYXuanSong 55S>
+汉仪玄宋 75S <HYXuanSong 75S>
+....
+
 // {back_to_top}

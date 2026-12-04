@@ -1,0 +1,35 @@
+version : 2
+
+namef:
+  master: '[Nekomoe kissaten] Watashi no Shiawase na Kekkon S2 [{{ep}}][Web].{{lang}}'
+  op: 'Watakon_S2_OP_02.{{lang}}'
+
+fps:
+  "24000/1001"
+
+tpl_fr:
+  op: 6138  # op结束后首帧
+
+shift_fr:
+  '02':
+    op: [0, 6138]
+  '03':
+    op: [-623, 5515]
+  '04': # DSNP, 24f black
+    op: [-1917, 4221]
+  '05': # DSNP, 24f black
+    op: [2302, 8440]
+  '06': # DSNP, front black, 36f? 24?
+    op: [-2061, 4077]
+  '07':
+    op: [-1845, 4293]
+  '08':
+    op: [-1797, 4341]
+  '09':
+    op: [96, 6234]
+  '11':
+    op: [-2757, 3381]
+  '12': # NF
+    op: [-2829, 3309]
+  '13': # NF
+    op: [-2373, 3765]
